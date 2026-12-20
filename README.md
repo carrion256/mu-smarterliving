@@ -1,6 +1,6 @@
 # mu-smarterliving
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 **Smart meter API client and Home Assistant integration for Manx Utilities (Isle of Man) electricity monitoring — a zero-dependency Python CLI for the Hildebrand / Glowmarkt platform behind SmarterLiving.** Query half-hourly consumption (kWh) and cost data from your IoM smart meter, run a lightweight local JSON bridge, and surface live energy sensors in [Home Assistant](https://www.home-assistant.io/) — no custom components, no MQTT, no pip installs.
 
@@ -101,4 +101,4 @@ Token cache path: `~/.cache/mu-smarterliving/token.json` (0600).
 
 ## License
 
-MIT
+MIT + NO CLAUDE License (MITNC-1.0). See [LICENSE](LICENSE).
